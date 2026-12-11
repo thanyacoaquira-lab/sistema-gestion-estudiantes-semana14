@@ -1,0 +1,232 @@
+
+/* =====================================
+   SISTEMA DE GESTION DE ESTUDIANTES
+   ESTILOS GENERALES
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f1f5f9;
+    color: #1e293b;
+    min-height: 100vh;
+    width: 100%;
+    overflow-x: hidden;
+}
+
+/* =====================================
+   ENCABEZADO
+===================================== */
+
+header {
+    width: 100%;
+    background-color: #17365d;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+header h1 {
+    font-size: 30px;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #dbeafe;
+    font-size: 16px;
+}
+
+/* =====================================
+   CONTENIDO PRINCIPAL
+===================================== */
+
+main {
+    width: 92%;
+    max-width: 1000px;
+    margin: 35px auto;
+}
+
+/* =====================================
+   FORMULARIO Y LISTADO
+===================================== */
+
+.formulario,
+.lista {
+    width: 100%;
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+    color: #17365d;
+    font-size: 22px;
+    margin-bottom: 22px;
+}
+
+/* =====================================
+   FORMULARIO
+===================================== */
+
+#formEstudiante {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+    gap: 10px;
+}
+
+#formEstudiante label {
+    display: block;
+    width: 100%;
+    font-size: 14px;
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+#formEstudiante input {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    padding: 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    font-size: 15px;
+    background-color: white;
+    margin: 0;
+}
+
+#formEstudiante input:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px #dbeafe;
+}
+
+/* =====================================
+   BOTONES
+===================================== */
+
+button {
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    padding: 13px 20px;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #1d4ed8;
+}
+
+#formEstudiante button {
+    width: 100%;
+    margin-top: 15px;
+}
+
+#btnListar {
+    margin-bottom: 20px;
+}
+
+/* =====================================
+   MENSAJES
+===================================== */
+
+#mensaje {
+    margin-top: 15px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #166534;
+}
+
+/* =====================================
+   TABLA DE ESTUDIANTES
+===================================== */
+
+.tabla-contenedor {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 600px;
+}
+
+thead {
+    background-color: #17365d;
+    color: white;
+}
+
+th {
+    padding: 14px;
+    text-align: left;
+    font-size: 14px;
+}
+
+td {
+    padding: 13px;
+    border-bottom: 1px solid #e2e8f0;
+    font-size: 14px;
+}
+
+tbody tr:hover {
+    background-color: #f1f5f9;
+}
+
+/* =====================================
+   DISEÑO PARA TABLETS Y CELULARES
+===================================== */
+
+@media (max-width: 650px) {
+
+    header {
+        padding: 25px 12px;
+    }
+
+    header h1 {
+        font-size: 22px;
+    }
+
+    header p {
+        font-size: 14px;
+    }
+
+    main {
+        width: 94%;
+        margin: 20px auto;
+    }
+
+    .formulario,
+    .lista {
+        padding: 20px 16px;
+    }
+
+    h2 {
+        font-size: 19px;
+    }
+
+    #formEstudiante input {
+        font-size: 14px;
+    }
+
+    button {
+        width: 100%;
+    }
+}
